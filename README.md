@@ -2,16 +2,16 @@
 
 ---
 
-### 🚀 Unity & Unreal Gameplay Systems Developer
-*Transforming ideas into living worlds!*
+### 🚀 Unity & Unreal Engine Programmer | Blueprints & C#
+*I build gameplay mechanics in Blueprints, from scoring and upgrades to player interactions.*
 
 ---
 
 ### 😁 About Me
-- 🎮 **Role:** Developer of gameplay, progression, and gamification systems (C#, Unity, Unreal Engine Blueprint).
-- 🎓 **Graduation:** Systems analysis and development.
-- 🎯 **Specialty:** Gamification and Game System Development using: **| C# e Blueprint |**.
-- 🎨 **Interests:** I like to be involved with the project I'm working on from the initial idea to the final product, seeing the work come to life!
+- 🎮 Current focus: Gameplay programming in Unreal Engine 5, with Blueprints as my main tool.
+- 🎓 Education: Degree in Systems Analysis and Development.
+- 🎯 What I'm learning: I work through C# exercises in Unity, then recreate the same rules in Unreal to see how variables and conditions translate into Blueprint nodes.
+- 🎨 What I build: I published a Windows clicker game and developed FORGE, a Python add-on for Blender that generates 3D geometry, textures, and PBR materials from reference images using local AI tools.
 
 ---
 
@@ -20,16 +20,16 @@
   <img src="https://skillicons.dev/icons?i=cs,py,unity,unreal,visualstudio,git,github,html,javascript,cpp,css,typescript&perline=8" />
 </p>
 
-> **Note:** My repositories focus on **Unity | Unreal Engine 5 | C# | Blueprint | Git | OOP**, where I apply concepts of Game Development, Code Architecture, gameplay systems, progression systems, and applied gamification, to create a structure with maximum practicality and efficiency.
+> **Note:** I use Unreal Engine 5 and Blueprints for gameplay projects, Unity and C# for programming practice, and Python for Blender tools.
 
 ---
 
 ## 🚩 Core Skills
-- Gameplay Systems Architecture
-- Progression Systems
-- Multiplayer Foundations
-- Gamification Design
-- Object-Oriented Programming
+- Blueprint visual scripting and gameplay logic
+- Player interactions and event-driven logic
+- Scoring, upgrade unlocks, and progression systems
+- Programming fundamentals in C#
+- Python tools for Blender and version control with Git
 
 ---
 
@@ -49,6 +49,6 @@
 ### 🎮 Games Portfolio!
 <p align="left">
   <a href= "https://manogus.itch.io/" target="_blank">
-  <img src="https://img.icons8.com/?size=100&id=XrWrgAx9pAYM&format=png&color=000000" />
+  <img src="https://img.icons8.com/?size=100&id=XrWrgAx9pAYM&format=png&color=000000" alt="Games portfolio on itch.io"/>
   <br />
 </p>
