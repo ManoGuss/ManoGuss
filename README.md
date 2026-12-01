@@ -1,54 +1,106 @@
-# Hello, I'm Gustavo Henrique Silva 👋
+# Hi, I'm Gustavo Henrique Silva 👋
 
----
+### AI-Assisted Development | Automation | Software & Interactive Tools
 
-### 🚀 Unity & Unreal Engine Programmer | Blueprints & C#
-*I build gameplay mechanics in Blueprints, from scoring and upgrades to player interactions.*
+I use AI tools, programming, and automation to turn ideas into
+working solutions — from websites and software modifications
+to Blender tools and interactive applications.
 
----
+## 👨‍💻 About Me
 
-### 😁 About Me
-- 🎮 Current focus: Gameplay programming in Unreal Engine 5, with Blueprints as my main tool.
-- 🎓 Education: Degree in Systems Analysis and Development.
-- 🎯 What I'm learning: I work through C# exercises in Unity, then recreate the same rules in Unreal to see how variables and conditions translate into Blueprint nodes.
-- 🎨 What I build: I published a Windows clicker game and developed FORGE, a Python add-on for Blender that generates 3D geometry, textures, and PBR materials from reference images using local AI tools.
+- 🎓 Degree in Systems Analysis and Development.
+- 🤖 Focused on AI-assisted development, prompt design, and workflows that connect AI tools to practical tasks.
+- 🏢 Previous experience at DXC Technology and Banco Bradesco, involving internal systems, process automation, CRM, operations, and customer service.
+- 🛠️ Hands-on projects involving local AI tools, Python, Blender, websites, and Unreal Engine.
+- 📚 Expanding my programming knowledge through Python, C#, and project-based learning.
+- 🎯 Open to junior opportunities in AI development, automation, software development, and technical solutions.
 
----
+## 🚀 Featured Projects
 
-### 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,py,unity,unreal,visualstudio,git,github,html,javascript,cpp,css,typescript&perline=8" />
-</p>
+### FORGE — AI-Powered Blender Add-on
 
-> **Note:** I use Unreal Engine 5 and Blueprints for gameplay projects, Unity and C# for programming practice, and Python for Blender tools.
+Developed a Python add-on for Blender that connects multiple
+local AI tools to generate 3D assets from reference images.
 
----
+The workflow includes:
 
-## 🚩 Core Skills
-- Blueprint visual scripting and gameplay logic
-- Player interactions and event-driven logic
-- Scoring, upgrade unlocks, and progression systems
-- Programming fundamentals in C#
-- Python tools for Blender and version control with Git
+- Reference image analysis.
+- 3D geometry and mesh generation.
+- Texture and painting workflows.
+- PBR maps and material creation.
+- Configurable polygon limits and asset export.
 
----
+This project combines AI tool integration, workflow automation,
+and 3D content creation.
 
-### 📫 Let's talk?
-<p align="left">
-  <a href="https://www.linkedin.com/in/manogus" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  &nbsp;
-  <a href="mailto:gmanogus@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
+### English Quest — AI Learning Assistant
 
-<br />
+Created a source-based English learning notebook using
+Gemini Notebook / NotebookLM.
 
-### 🎮 Games Portfolio!
-<p align="left">
-  <a href= "https://manogus.itch.io/" target="_blank">
-  <img src="https://img.icons8.com/?size=100&id=XrWrgAx9pAYM&format=png&color=000000" alt="Games portfolio on itch.io"/>
-  <br />
-</p>
+The project combines:
+
+- A conversational tutor guided by custom prompts.
+- Short learning missions and practice activities.
+- Explanations supported by source citations.
+- Mind maps, slides, audio summaries, quizzes, and flashcards.
+- Documentation of sources, prompts, and generated materials.
+
+### Websites & Software Customization
+
+Built websites with AI assistance and worked on software
+fixes and modifications, using iterative prompting,
+testing, and refinement.
+
+### Interactive Projects — Unreal Engine
+
+Published a Windows clicker game built with Unreal Engine
+and Blueprints, implementing user interactions, scoring,
+upgrades, and progression logic.
+
+## 🧩 Practical Skills
+
+- Breaking down requirements into actionable tasks.
+- Writing and refining prompts for development workflows.
+- Integrating local AI tools into creative pipelines.
+- Testing AI-generated outputs and refining results.
+- Building Python tools for Blender.
+- Developing interactive logic with Unreal Engine Blueprints.
+- Documenting projects and using Git and GitHub.
+
+## 🛠️ Technologies & Tools
+
+- **AI & workflows:** Local AI tools, prompt design, Gemini Notebook / NotebookLM.
+- **Development:** Python, C#, JavaScript, HTML, and CSS — with proficiency varying by tool and project.
+- **3D & interactive applications:** Blender, Unreal Engine, and Blueprints.
+- **Programming practice:** Unity and C#.
+- **Version control:** Git and GitHub.
+
+## 🌱 Current Direction
+
+I am building toward AI engineering roles, with an interest
+in AI integrations, automation, and applications that solve
+practical problems.
+
+I use my projects to strengthen programming fundamentals,
+understand how tools work together, and evaluate the results
+of AI-assisted development.
+
+## 💼 Opportunities
+
+Interested in junior roles involving:
+
+- AI applications and integrations.
+- Workflow and process automation.
+- Software and web development.
+- Internal tools and technical solutions.
+- Interactive applications and real-time 3D.
+
+Based in Brazil and open to discussing local and
+international opportunities.
+
+## 📫 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/manogus)
+- [Email](mailto:gmanogus@gmail.com)
+- [Interactive Projects on itch.io](https://manogus.itch.io/)
